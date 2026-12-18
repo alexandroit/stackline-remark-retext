@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/remark-retext/)** | **[npm](https://www.npmjs.com/package/@stackline/remark-retext)** | **[Issues](https://github.com/alexandroit/stackline-remark-retext/issues)** | **[Repository](https://github.com/alexandroit/stackline-remark-retext)**
 
-**Current package version:** `1.0.3`
+**Current package version:** `1.0.4`
 
 ---
+
+## What's new in 1.0.4
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 2).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/remark-retext@1.0.3` |
+| Package | `@stackline/remark-retext@1.0.4` |
 | API target | `remark-retext@5.0.1` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
